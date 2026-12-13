@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Parv Dabhi 👋
 
-<!--
-**parv-dabhi/parv-dabhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+I'm a B.Tech CSE student passionate about
+Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🌱 Currently learning Python and AI/ML.
+- 💻 Practicing programming and problem-solving.
+- 🤖 Interested in Machine Learning, Deep Learning and Generative AI
+- 📚 Building projects and improving my skills.
+
+## 🛠️ Technologies I'm Learning
+- Python
+- NumPy
+- Pandas
+- SQL
+- Machine Learning
+- Deep Learning
+- Generative AI
+
+## 🎯 Goals
+- Build practical AI/ML projects.
+- Develop strong programming skills.
+- Become an AI/ML Engineer.
+
+## 📌 My Learning Journey
+I use this GitHub profile to document
+my learning progress, practice code,
+and projects.
+
+---
+⭐ Thanks for visiting my profile!
