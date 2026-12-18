@@ -32,3 +32,14 @@ and projects.
 
 ---
 ⭐ Thanks for visiting my profile!
+
+---
+
+## 🏆 Certifications & Training
+
+### IBM SkillsBuild – AI Data Science & Agentic Systems
+
+- **Program:** 2-Week IBM SkillsBuild Training Program
+- **In Association With:** BharatCares
+- **Duration:** 1 June 2026 – 15 June 2026
+- **Certificate:** [View Certificate](Certificates/Dabhi%20Parv%20Sanjaykumar%202-Week%20IBM%20SkillsBuild%20Certificate%20%281%29.pdf)
